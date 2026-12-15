@@ -7,7 +7,7 @@
 ### 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,go,rust,docker,kubernetes,aws,postgres,redis,git,github" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,docker,postgres,git,github" alt="Tech Stack" />
 </p>
 
 ---
